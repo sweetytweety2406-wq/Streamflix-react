@@ -1,0 +1,66 @@
+.rowSection {
+  padding: 12px 0;
+  position: relative;
+}
+
+.rowTitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0 0 10px 4%;
+  color: var(--text-secondary);
+}
+
+.carouselWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.rowScroller {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  overflow-y: visible;
+  padding: 16px 4%;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.rowScroller::-webkit-scrollbar {
+  display: none;
+}
+
+.arrowBtn {
+  position: absolute;
+  top: 16px;
+  bottom: 16px;
+  width: 44px;
+  background: rgba(20, 20, 20, 0.72);
+  color: #ffffff;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.25s ease, background 0.25s ease;
+}
+
+.carouselWrapper:hover .arrowBtn {
+  opacity: 1;
+}
+
+.arrowBtn:hover {
+  background: rgba(20, 20, 20, 0.92);
+}
+
+.leftArrow {
+  left: 0;
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+}
+
+.rightArrow {
+  right: 0;
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}

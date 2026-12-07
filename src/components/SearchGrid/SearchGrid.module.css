@@ -1,0 +1,28 @@
+.searchContainer {
+  min-height: 100vh;
+  padding: 100px 4% 48px;
+}
+
+.heading {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+.empty {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  margin-top: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.grid > div {
+  flex: unset;
+  width: 100%;
+}

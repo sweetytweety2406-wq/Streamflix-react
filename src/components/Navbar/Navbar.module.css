@@ -1,0 +1,122 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 68px;
+  padding: 0 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: var(--z-navbar);
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8) 10%, transparent);
+  transition: background-color 0.35s ease;
+}
+
+.scrolled {
+  background-color: var(--bg-primary);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand {
+  color: var(--netflix-red);
+  font-size: 1.75rem;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+.kidsPill {
+  background-color: #46d369;
+  color: #000000;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: var(--transition-smooth);
+}
+
+.searchActive {
+  background: rgba(15, 15, 15, 0.72);
+  backdrop-filter: blur(8px);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.searchInput {
+  width: 0;
+  opacity: 0;
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  outline: none;
+  transition: width 0.3s ease, opacity 0.2s ease;
+}
+
+.searchActive .searchInput {
+  width: 210px;
+  opacity: 1;
+  margin: 0 8px;
+}
+
+.iconBtn {
+  background: transparent;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+}
+
+.profileSwitch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary);
+  padding: 5px 12px;
+  border-radius: 6px;
+  transition: var(--transition-smooth);
+}
+
+.profileSwitch:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.miniAvatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  .searchActive .searchInput {
+    width: 130px;
+  }
+  .profileLabel {
+    display: none;
+  }
+}
